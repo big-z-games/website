@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morpion+ - Big Z Games</title>
+<meta name="description" content="Le morpion en trois styles : Classique, Infini et Inversé. Jouez avec un ami sur un seul téléphone ou contre le bot.">
+<meta property="og:title" content="Morpion+ - Big Z Games">
+<meta property="og:description" content="Le morpion en trois styles : Classique, Infini et Inversé. Jouez avec un ami sur un seul téléphone ou contre le bot.">
+<meta property="og:image" content="https://bigzgames.com/img/icon.png">
+<meta name="theme-color" content="#12142a">
+<link rel="canonical" href="https://bigzgames.com/fr/games/tic-tac-toe-plus/">
+<link rel="alternate" hreflang="en" href="https://bigzgames.com/en/games/tic-tac-toe-plus/">
+<link rel="alternate" hreflang="fr" href="https://bigzgames.com/fr/games/tic-tac-toe-plus/">
+<link rel="alternate" hreflang="pt-BR" href="https://bigzgames.com/pt/games/tic-tac-toe-plus/">
+<link rel="alternate" hreflang="x-default" href="https://bigzgames.com/en/games/tic-tac-toe-plus/">
+<link rel="icon" href="../../../img/shell.png">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="../../"><img src="../../../img/shell.png" alt="" width="46" height="42">Big Z Games</a>
+  <nav class="menu"><a href="../../">Accueil</a></nav>
+  <nav class="langs" aria-label="Langue"><a href="../../../en/games/tic-tac-toe-plus/" lang="en" hreflang="en">English</a><span aria-current="true">Français</span><a href="../../../pt/games/tic-tac-toe-plus/" lang="pt-BR" hreflang="pt-BR">Português</a></nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <h1>Morpion+</h1>
+    <p>Le jeu que vous connaissez, avec deux nouvelles façons de jouer. Défiez un ami sur un seul téléphone ou affrontez le bot.</p>
+    <p class="soon">Bientôt sur Android</p>
+  </div>
+  <img src="../../../img/board.png" alt="Une grille de morpion avec trois X orange en diagonale et deux O bleus" width="600" height="600">
+</section>
+
+<!-- Shapes reused by the three small boards below -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="grid" viewBox="0 0 300 300"><g fill="#12142a"><rect x="4" y="4" width="92" height="92" rx="20"/><rect x="104" y="4" width="92" height="92" rx="20"/><rect x="204" y="4" width="92" height="92" rx="20"/><rect x="4" y="104" width="92" height="92" rx="20"/><rect x="104" y="104" width="92" height="92" rx="20"/><rect x="204" y="104" width="92" height="92" rx="20"/><rect x="4" y="204" width="92" height="92" rx="20"/><rect x="104" y="204" width="92" height="92" rx="20"/><rect x="204" y="204" width="92" height="92" rx="20"/></g></symbol>
+  <symbol id="x" viewBox="0 0 100 100"><path d="M31 31 69 69M69 31 31 69" stroke="#ff8a3d" stroke-width="9" stroke-linecap="round"/></symbol>
+  <symbol id="o" viewBox="0 0 100 100"><circle cx="50" cy="50" r="20" fill="none" stroke="#6fd3ff" stroke-width="9"/></symbol>
+</svg>
+
+<section class="band"><div class="wrap">
+  <h2>Trois styles, trois jeux différents</h2>
+  <ul class="styles">
+    <li>
+      <svg viewBox="0 0 300 300" role="img" aria-label="X gagne avec trois marques alignées en haut"><use href="#grid"/><use href="#x" x="0" y="0" width="100" height="100"/><use href="#x" x="100" y="0" width="100" height="100"/><use href="#x" x="200" y="0" width="100" height="100"/><use href="#o" x="0" y="100" width="100" height="100"/><use href="#o" x="100" y="100" width="100" height="100"/><path d="M24 50H276" stroke="#ff8a3d" stroke-width="8" stroke-linecap="round"/></svg>
+      <div><h3>Classique</h3><p>Trois marques alignées et vous gagnez. Celui que tout le monde connaît.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 300 300" role="img" aria-label="Chaque joueur a trois marques, et le X le plus ancien est pâle, car il part ensuite"><use href="#grid"/><use href="#x" x="0" y="0" width="100" height="100" opacity=".3"/><use href="#x" x="100" y="100" width="100" height="100"/><use href="#x" x="100" y="200" width="100" height="100"/><use href="#o" x="100" y="0" width="100" height="100"/><use href="#o" x="200" y="200" width="100" height="100"/><use href="#o" x="0" y="100" width="100" height="100"/></svg>
+      <div><h3>Infini</h3><p>Vous ne gardez que trois marques. Placez-en une autre et la plus ancienne disparaît. Jamais de match nul.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 300 300" role="img" aria-label="O a aligné trois marques à droite et perd"><use href="#grid"/><use href="#o" x="200" y="0" width="100" height="100"/><use href="#o" x="200" y="100" width="100" height="100"/><use href="#o" x="200" y="200" width="100" height="100"/><use href="#x" x="100" y="100" width="100" height="100"/><use href="#x" x="0" y="100" width="100" height="100"/><use href="#x" x="100" y="200" width="100" height="100"/><path d="M250 24V276" stroke="#6fd3ff" stroke-width="8" stroke-linecap="round"/></svg>
+      <div><h3>Inversé</h3><p>Trois marques alignées et vous perdez. Forcez votre adversaire à compléter la ligne.</p></div>
+    </li>
+  </ul>
+</div></section>
+
+<section class="wrap facts">
+  <h2>Simple par choix</h2>
+  <div>
+    <ul>
+      <li>Deux joueurs sur un seul téléphone, ou un joueur contre un bot Facile, Moyen ou Difficile</li>
+      <li>Sans publicité et sans compte</li>
+      <li>Fonctionne hors ligne et ne collecte aucune donnée</li>
+      <li>En français, en anglais et en portugais du Brésil</li>
+    </ul>
+    <p><a href="privacy/">Politique de confidentialité de Morpion+</a></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Big Z Games</span><a href="../../privacy/">Confidentialité du site</a></div></footer>
+</body>
+</html>

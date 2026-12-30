@@ -1,0 +1,69 @@
+/* Big Z Games website. Colors match the game. */
+:root{color-scheme:dark;--bg:#12142a;--card:#1e2140;--line:#2e3260;--ink:#f4f5fb;--soft:#a9adc8;--x:#ff8a3d;--o:#6fd3ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:var(--o);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--x);outline-offset:4px;border-radius:4px}
+h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding-block:20px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--ink);font-weight:700;font-size:20px;text-decoration:none}
+.brand img{width:46px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav>*{padding-block:10px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.langs{font-size:16px}
+.langs a{color:var(--soft)}
+.langs span{color:var(--x);font-weight:700}
+
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(32px,6vw,88px);padding-block:clamp(32px,6vw,80px) clamp(56px,8vw,104px)}
+.hero p{font-size:clamp(18px,2vw,21px);color:var(--soft);margin-top:20px;max-width:34ch}
+.hero img{width:100%;max-width:460px;justify-self:center}
+.hero .soon,.soon{margin-top:22px;color:var(--x);font-size:19px;font-weight:700}
+.button{display:inline-block;margin-top:28px;padding:12px 22px;border-radius:14px;background:var(--x);color:var(--bg);font-weight:700;text-decoration:none}
+.button:hover{background:#ffa263}
+
+.band{background:var(--card);padding-block:clamp(52px,7vw,92px)}
+.game{display:grid;grid-template-columns:minmax(0,320px) 1fr;align-items:center;gap:clamp(28px,6vw,80px);margin-top:36px;padding:clamp(24px,4vw,48px);border-radius:28px;background:var(--bg)}
+.game h3{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+.game p{max-width:46ch}
+
+.styles{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px)}
+.styles svg{width:100%;max-width:260px;margin-bottom:22px}
+.styles h3{font-size:24px;margin-bottom:8px}
+.styles p{color:var(--soft)}
+
+.facts{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(24px,5vw,80px);padding-block:clamp(52px,7vw,92px)}
+.facts ul{margin:0 0 24px;padding-left:1.1em;font-size:19px}
+.facts li{margin-bottom:12px}
+.facts li::marker{color:var(--x)}
+
+.contact{padding-block:clamp(52px,7vw,92px)}
+.contact p{margin-top:14px;font-size:19px}
+
+footer{padding-block:28px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+/* Privacy policies */
+.policy{width:min(720px,100% - 40px);margin-inline:auto;padding-block:32px 72px}
+.policy h1{font-size:clamp(32px,5vw,46px)}
+.policy h2{font-size:21px;margin:34px 0 8px}
+.policy .date{color:var(--soft);margin:10px 0 24px}
+.policy p+p{margin-top:12px}
+
+@media(max-width:760px){
+  .hero,.facts,.game{grid-template-columns:minmax(0,1fr)}
+  .hero img{max-width:320px}
+  .game img{max-width:240px}
+  .styles{grid-template-columns:minmax(0,1fr)}
+  .styles li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 20px;align-items:start}
+  .styles svg{margin:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
